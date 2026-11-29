@@ -1,5 +1,11 @@
 # 💫 About Me:
-Hello, my name is Ehsan , a dedicated and skilled Web Developer with a strong foundation in Python and JavaScript. I am 28 years old and hold a Bachelor’s degree in Electrical Power Engineering. My journey in web development has been driven by a commitment to continuous learning and an enthusiasm for creating efficient, scalable solutions. Please feel free to explore my projects and contributions, and do not hesitate to connect if you would like to collaborate or discuss technology. 
+Hello! I'm Ehsan, a Software Engineer specializing in Backend Development and AI-Integrated Systems.
+
+My primary focus is building reliable, scalable backend applications using Python, FastAPI, and modern technologies. I'm also interested in AI-powered applications, system architecture, and developing practical software solutions.
+
+I hold a Bachelor's degree in Electrical Power Engineering, and I'm passionate about continuous learning, solving challenging problems, and building meaningful products.
+
+Feel free to explore my projects and contributions. I'm always open to connecting, sharing ideas, and discussing potential collaborations.
 
 
 ## 🌐 Socials:
